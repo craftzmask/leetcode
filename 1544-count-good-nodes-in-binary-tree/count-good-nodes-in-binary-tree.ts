@@ -19,8 +19,8 @@ function goodNodes(root: TreeNode | null): number {
     if (!node) return;
 
     if (node.val >= maxSoFar) {
-        ans++;
         maxSoFar = node.val;
+        ans++;
     }
 
     count(node.left, maxSoFar);
