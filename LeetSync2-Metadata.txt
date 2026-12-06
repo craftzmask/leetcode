@@ -1,2 +1,0 @@
-1448-count-good-nodes-in-binary-tree|Medium|1796544000000
-49-group-anagrams|Medium|1796544000000
