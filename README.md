@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/craftzmask/leetcode/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/craftzmask/leetcode/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -94,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/craftzmask/leetcode/tree/master/0011-container-with-most-water) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/craftzmask/leetcode/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
