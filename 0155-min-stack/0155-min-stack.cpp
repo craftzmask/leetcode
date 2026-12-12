@@ -7,9 +7,9 @@ public:
     
     void push(int value) {
         if (st.empty()) {
-            st.push({ value, value });
+            st.emplace(value, value);
         } else {
-            st.push({ value, min(value, getMin()) });
+            st.emplace(value, min(value, getMin()));
         }
     }
     
