@@ -15,10 +15,7 @@ public:
 
         int ans = 0;
         for (int i = 0; i < n; i++) {
-            const int water = min(max_lefts[i], max_rights[i]) - height[i];
-            if (water > 0) {
-                ans += water;
-            }
+            ans += min(max_lefts[i], max_rights[i]) - height[i];
         }
 
         return ans;
