@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/craftzmask/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/craftzmask/leetcode/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/craftzmask/leetcode/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/craftzmask/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/craftzmask/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/craftzmask/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/craftzmask/leetcode/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/craftzmask/leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/craftzmask/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/craftzmask/leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/craftzmask/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/craftzmask/leetcode/tree/master/0155-min-stack) |
 ## Bracket Sequences
@@ -97,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/craftzmask/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
