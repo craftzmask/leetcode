@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/craftzmask/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/craftzmask/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 ## Stack
@@ -107,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/craftzmask/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/craftzmask/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
