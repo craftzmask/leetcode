@@ -7,7 +7,7 @@ var threeSumClosest = function(nums, target) {
     nums.sort((a, b) => a - b);
 
     let ans = nums[0] + nums[1] + nums[2];
-    for (let i = 0; i < nums.length; i++) {
+    for (let i = 0; i < nums.length - 2; i++) {
         if (i > 0 && nums[i - 1] === nums[i]) {
             continue;
         }
