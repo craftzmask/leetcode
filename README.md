@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/craftzmask/leetcode/tree/master/0016-3sum-closest) |
 | [0036-valid-sudoku](https://github.com/craftzmask/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
+| [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/craftzmask/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 ## Sorting
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 ## Tree
 |  |
@@ -118,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/craftzmask/leetcode/tree/master/0036-valid-sudoku) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
