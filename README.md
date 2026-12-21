@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/craftzmask/leetcode/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/craftzmask/leetcode/tree/master/0016-3sum-closest) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/craftzmask/leetcode/tree/master/0001-two-sum) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/craftzmask/leetcode/tree/master/0242-valid-anagram) |
