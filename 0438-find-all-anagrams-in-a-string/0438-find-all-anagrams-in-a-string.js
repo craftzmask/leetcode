@@ -4,6 +4,10 @@
  * @return {number[]}
  */
 var findAnagrams = function(s, p) {
+    if (p.length > s.length) {
+        return [];
+    }
+
     const ans = [];
     const base = 'a'.charCodeAt(0);
 
@@ -17,7 +21,7 @@ var findAnagrams = function(s, p) {
     let l = 0;
     let r = p.length - 1;
     while (r < s.length) {
-        if (isEqual(count1, count2)) {
+        if (isArrayEqual(count1, count2)) {
             ans.push(l);
         }
 
@@ -28,7 +32,7 @@ var findAnagrams = function(s, p) {
     return ans;
 };
 
-var isEqual = function(arr1, arr2) {
+var isArrayEqual = function(arr1, arr2) {
     for (let i = 0; i < 26; i++) {
         if (arr1[i] !== arr2[i]) {
             return false;
