@@ -3,7 +3,7 @@
  * @return {number}
  */
 var maxPoints = function(points) {
-    if (points.length === 1) return 1;
+    if (points.length < 2) return points.length;
     
     let ans = 0;
     for (let i = 0; i < points.length; i++) {
