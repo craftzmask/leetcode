@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/craftzmask/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0128-longest-consecutive-sequence](https://github.com/craftzmask/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/craftzmask/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/craftzmask/leetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/craftzmask/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/craftzmask/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0149-max-points-on-a-line](https://github.com/craftzmask/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/craftzmask/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/craftzmask/leetcode/tree/master/0242-valid-anagram) |
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/craftzmask/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/craftzmask/leetcode/tree/master/0704-binary-search) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/craftzmask/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
