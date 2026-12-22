@@ -4,37 +4,25 @@
  * @return {boolean}
  */
 var searchMatrix = function(matrix, target) {
+    const m = matrix.length;
+    const n = matrix[0].length;
     let l = 0;
-    let r = matrix.length - 1;
+    let r = m * n - 1;
 
     while (l <= r) {
-        const m = Math.floor((l + r) / 2);
-        if (matrix[m][0] > target) {
-            r = m - 1;
-        } else if (matrix[m].at(-1) < target) {
-            l =  m + 1;
-        } else {
-            return binarySearch(matrix[m], target);
-        }
-    }
+        const mid = Math.floor((l + r) / 2);
+        const row = Math.floor(mid / n);
+        const col = mid % n;
+        const value = matrix[row][col];
 
-    return false;
-};
-
-var binarySearch = function(arr, target) {
-    let l = 0;
-    let r = arr.length - 1;
-
-    while (l <= r) {
-        const m = Math.floor((l + r) / 2);
-        if (arr[m] > target) {
-            r = m - 1;
-        } else if (arr[m] < target) {
-            l = m + 1;
+        if (value > target) {
+            r = mid - 1;
+        } else if (value < target) {
+            l =  mid + 1;
         } else {
             return true;
         }
     }
 
     return false;
-}
+};
