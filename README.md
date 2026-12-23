@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/craftzmask/leetcode/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/craftzmask/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/craftzmask/leetcode/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/craftzmask/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Sliding Window
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/craftzmask/leetcode/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/craftzmask/leetcode/tree/master/0125-valid-palindrome) |
 ## Divide and Conquer
 |  |
 | ------- |
