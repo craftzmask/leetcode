@@ -7,7 +7,7 @@ var trap = function(height) {
     let r = height.length - 1;
     let maxLeft = height[l];
     let maxRight = height[r];
-
+    
     let ans = 0;
     while (l < r) {
         if (maxLeft < maxRight) {
