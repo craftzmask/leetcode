@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/craftzmask/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/craftzmask/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0704-binary-search](https://github.com/craftzmask/leetcode/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/craftzmask/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/craftzmask/leetcode/tree/master/0875-koko-eating-bananas) |
 ## Stack
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/craftzmask/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/craftzmask/leetcode/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/craftzmask/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 ## Sorting
 |  |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/craftzmask/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/craftzmask/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0739-daily-temperatures](https://github.com/craftzmask/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/craftzmask/leetcode/tree/master/0853-car-fleet) |
 ## Tree
 |  |
