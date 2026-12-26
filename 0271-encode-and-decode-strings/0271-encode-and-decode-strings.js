@@ -1,3 +1,5 @@
+const DELIM = "\0";
+
 /**
  * Encodes a list of strings to a single string.
  *
@@ -5,7 +7,7 @@
  * @return {string}
  */
 var encode = function(strs) {
-    return strs.map(s => `${s.length}${String.fromCharCode(0)}${s}`).join("");
+    return strs.map(s => `${s.length}${DELIM}${s}`).join("");
 };
 
 /**
@@ -16,19 +18,19 @@ var encode = function(strs) {
  */
 var decode = function(s) {
     const strs = [];
-    let line = [];
     
     let i = 0;
     while (i < s.length) {
-        if (s[i] !== String.fromCharCode(0)) {
-            line.push(s[i]);
-        } else {
-            const size = Number(line.join(""));
-            strs.push(s.substring(i + 1, i + size + 1));
-            line = [];
-            i += size;
+        const delimIdx = s.indexOf(DELIM, i);
+        if (delimIdx === -1) {
+            break;
         }
-        i++;
+
+        const size = Number(s.slice(i, delimIdx));
+        const start = delimIdx + 1;
+        const end = start + size;
+        strs.push(s.substring(start, end));
+        i = end;
     }
 
     return strs;
