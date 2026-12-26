@@ -29,7 +29,7 @@ var decode = function(s) {
         const size = Number(s.slice(i, delimIdx));
         const start = delimIdx + 1;
         const end = start + size;
-        strs.push(s.substring(start, end));
+        strs.push(s.slice(start, end));
         i = end;
     }
 
