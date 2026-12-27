@@ -38,6 +38,7 @@ var findMedianSortedArrays = function(nums1, nums2) {
 
     return (l + nextVal) / 2;
 };
+
 var countSmallerOrEqualThanTarget = function(arr, target) {
     let l = 0;
     let r = arr.length - 1;
