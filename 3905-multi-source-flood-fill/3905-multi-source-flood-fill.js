@@ -6,9 +6,6 @@
  */
 var colorGrid = function(n, m, sources) {
     const grid = Array.from({ length: n }, () => new Array(m).fill(0));
-    if (n === 0 || m === 0 || sources.length === 0) {
-        return grid;
-    }
 
     const sortedSources = sources.toSorted((a, b) => b[2] - a[2]);
     
