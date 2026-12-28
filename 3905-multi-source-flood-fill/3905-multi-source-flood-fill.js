@@ -6,11 +6,10 @@
  */
 var colorGrid = function(n, m, sources) {
     const grid = Array.from({ length: n }, () => new Array(m).fill(0));
-
-    const sortedSources = sources.toSorted((a, b) => b[2] - a[2]);
+    sources.sort((a, b) => b[2] - a[2]);
     
     const queue = [];
-    for (const [r, c, color] of sortedSources) {
+    for (const [r, c, color] of sources) {
         if (grid[r][c] === 0) {
             grid[r][c] = color;
             queue.push([r, c, color]);
