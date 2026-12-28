@@ -24,29 +24,24 @@ var checkInclusion = function(s1, s2) {
         }
     }
 
-    let l = 0;
-    for (let r = s1.length; r < s2.length; r++) {
+    for (let l = 0, r = s1.length; r < s2.length; r++, l++) {
         if (matches === 26) {
             return true;
         }
 
-        // Remove outgoing character s2[l]
-        const lIdx = s2.charCodeAt(l) - base;
-        count2[lIdx]--;
-        if (count2[lIdx] === count1[lIdx]) {
-            matches++;
-        } else if (count2[lIdx] + 1 === count1[lIdx]) {
-            matches--;
-        }
-
-        l++;
-
-        // Add incoming character s2[r]
         const rIdx = s2.charCodeAt(r) - base;
         count2[rIdx]++;
         if (count2[rIdx] === count1[rIdx]) {
             matches++;
         } else if (count2[rIdx] - 1 === count1[rIdx]) {
+            matches--;
+        }
+
+        const lIdx = s2.charCodeAt(l) - base;
+        count2[lIdx]--;
+        if (count2[lIdx] === count1[lIdx]) {
+            matches++;
+        } else if (count2[lIdx] + 1 === count1[lIdx]) {
             matches--;
         }
     }
