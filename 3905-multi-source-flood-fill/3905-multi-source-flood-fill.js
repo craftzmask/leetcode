@@ -12,11 +12,11 @@ var colorGrid = function(n, m, sources) {
 
     const sortedSources = sources.toSorted((a, b) => b[2] - a[2]);
     
-    const queue = new Queue();
+    const queue = [];
     for (const [r, c, color] of sortedSources) {
         if (grid[r][c] === 0) {
             grid[r][c] = color;
-            queue.enqueue([r, c, color]);
+            queue.push([r, c, color]);
         }
     }
 
@@ -27,15 +27,16 @@ var colorGrid = function(n, m, sources) {
         [0, 1]
     ];
 
-    while (!queue.isEmpty()) {
-        const [r, c, color] = queue.dequeue();
+    let head = 0;
+    while (head < queue.length) {
+        const [r, c, color] = queue[head++];
         for (const [dr, dc] of dirs) {
             const nr = r + dr;
             const nc = c + dc;
 
             if (nr >= 0 && nr < n && nc >= 0 && nc < m && grid[nr][nc] === 0) {
                 grid[nr][nc] = color;
-                queue.enqueue([nr, nc, color]);
+                queue.push([nr, nc, color]);
             }
         }
     }
