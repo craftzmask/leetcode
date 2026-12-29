@@ -209,4 +209,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/craftzmask/leetcode/tree/master/0155-min-stack) |
 | [0271-encode-and-decode-strings](https://github.com/craftzmask/leetcode/tree/master/0271-encode-and-decode-strings) |
 | [0981-time-based-key-value-store](https://github.com/craftzmask/leetcode/tree/master/0981-time-based-key-value-store) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/craftzmask/leetcode/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/craftzmask/leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
