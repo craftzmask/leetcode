@@ -36,17 +36,8 @@ var reorderList = function(head) {
     let first = head;
     let second = prev;
 
-    while (first || second) {
-        if (!first) {
-            curr.next = second;
-            break;
-        }
-
-        if (!second) {
-            curr.next = first;
-            break;
-        }
-
+    // In odd length, the first is always shorter than second 1 node
+    while (second) {        
         const firstNext = first.next;
         const secondNext = second.next;
 
@@ -54,8 +45,8 @@ var reorderList = function(head) {
         if (!firstNext) {
             return head;
         }
-
         second.next = firstNext;
+
         first = firstNext;
         second = secondNext;
     }
