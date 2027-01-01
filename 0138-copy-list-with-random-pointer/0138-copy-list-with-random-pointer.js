@@ -12,8 +12,6 @@
  * @return {_Node}
  */
 var copyRandomList = function(head) {
-    if (!head) return head;
-
     const copies = new Map();
     
     let curr = head;
