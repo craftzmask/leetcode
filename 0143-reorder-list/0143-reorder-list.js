@@ -33,14 +33,10 @@ var reorderList = function(head) {
         curr = next;
     }
 
-    const sentinel = new ListNode();
-    curr = sentinel;
-
     let first = head;
     let second = prev;
 
-    let i = 0;
-    while (first|| second) {
+    while (first || second) {
         if (!first) {
             curr.next = second;
             break;
@@ -51,17 +47,18 @@ var reorderList = function(head) {
             break;
         }
 
-        if (i % 2 === 0) {
-            curr.next = first;
-            first = first.next;
-        } else {
-            curr.next = second;
-            second = second.next;
+        const firstNext = first.next;
+        const secondNext = second.next;
+
+        first.next = second;
+        if (!firstNext) {
+            return head;
         }
 
-        curr = curr.next;
-        i++;
+        second.next = firstNext;
+        first = firstNext;
+        second = secondNext;
     }
 
-    return sentinel.next;
+    return head;
 };
