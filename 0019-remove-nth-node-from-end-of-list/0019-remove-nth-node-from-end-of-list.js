@@ -13,8 +13,6 @@
 var removeNthFromEnd = function(head, n) {
     if (!head) return head;
 
-    if (!head.next) return null;
-
     let fast = head;
     for (let i = 0; i < n; i++) {
         fast = fast.next;
