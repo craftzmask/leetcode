@@ -11,26 +11,20 @@
  * @return {ListNode}
  */
 var removeNthFromEnd = function(head, n) {
-    if (!head) return head;
-
-    let fast = head;
-    for (let i = 0; i < n; i++) {
+    const sentinel = new ListNode(-1, head);
+    
+    let fast = sentinel;
+    for (let i = 0; i <= n; i++) {
         fast = fast.next;
     }
 
-    let slow = head;
-    while (fast && fast.next) {
+    let slow = sentinel;
+    while (fast) {
         slow = slow.next;
         fast = fast.next;
     }
 
-    if (!fast) {
-        return slow.next;
-    }
+    slow.next = slow.next.next;
 
-    if (slow.next) {
-        slow.next = slow.next.next;
-    }
-
-    return head;
+    return sentinel.next;
 };
